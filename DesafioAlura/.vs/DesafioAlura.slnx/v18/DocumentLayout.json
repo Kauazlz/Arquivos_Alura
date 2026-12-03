@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Kau\u00E3\\source\\repos\\DesafioAlura\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{84313F58-A4F9-4FFE-96FB-AB0FC7867735}|DesafioAlura\\DesafioAlura.csproj|c:\\users\\kau\u00E3\\source\\repos\\desafioalura\\desafioalura\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84313F58-A4F9-4FFE-96FB-AB0FC7867735}|DesafioAlura\\DesafioAlura.csproj|solutionrelative:desafioalura\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Kau\u00E3\\source\\repos\\DesafioAlura\\DesafioAlura\\Program.cs",
+              "RelativeDocumentMoniker": "DesafioAlura\\Program.cs",
+              "ToolTip": "C:\\Users\\Kau\u00E3\\source\\repos\\DesafioAlura\\DesafioAlura\\Program.cs",
+              "RelativeToolTip": "DesafioAlura\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T19:13:56.65Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
