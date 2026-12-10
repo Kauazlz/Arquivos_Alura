@@ -1,13 +1,14 @@
 ﻿class Musica
 {
-    public Musica(Banda banda) // construtor
+    public Musica(Banda artista, string nome) // construtor com parametros de nome do artista e o nome da musica
     {
-        Artista = Artista;
+        Artista = artista;
+        Nome = nome;
     }
 
 
 
-    public string Nome { get; set; }
+    public string Nome { get; }
     public int Duracao { get; set; }
     public Banda Artista { get; }
     public bool Disponivel { get; set; }
@@ -29,7 +30,7 @@
     public void ExibirFichaTecnica()
     {
         Console.WriteLine($"Nome: {Nome}");
-        Console.WriteLine($"Artista: {Artista}");
+        Console.WriteLine($"Artista: {Artista.Nome}");
         Console.WriteLine($"Duração: {Duracao}");
         if (Disponivel)
         {
